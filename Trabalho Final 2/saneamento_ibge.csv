@@ -1,0 +1,53 @@
+﻿"Tabela 6820 - Domicílios e Moradores, por tipo de domicílio"
+"Variável - Distribuição percentual dos domicílios (%)"
+"Unidade da Federação";"Ano x Tipo de domicílio"
+"Unidade da Federação";"2023"
+"Unidade da Federação";"Total"
+"Rondônia";"100,0"
+"Acre";"100,0"
+"Amazonas";"100,0"
+"Roraima";"100,0"
+"Pará";"100,0"
+"Amapá";"100,0"
+"Tocantins";"100,0"
+"Maranhão";"100,0"
+"Piauí";"100,0"
+"Ceará";"100,0"
+"Rio Grande do Norte";"100,0"
+"Paraíba";"100,0"
+"Pernambuco";"100,0"
+"Alagoas";"100,0"
+"Sergipe";"100,0"
+"Bahia";"100,0"
+"Minas Gerais";"100,0"
+"Espírito Santo";"100,0"
+"Rio de Janeiro";"100,0"
+"São Paulo";"100,0"
+"Paraná";"100,0"
+"Santa Catarina";"100,0"
+"Rio Grande do Sul";"100,0"
+"Mato Grosso do Sul";"100,0"
+"Mato Grosso";"100,0"
+"Goiás";"100,0"
+"Distrito Federal";"100,0"
+"Fonte: IBGE - Pesquisa Nacional por Amostra de Domicílios Contínua Anual - 1ª visita"
+
+"Notas"
+"A partir de 2025, as estimativas deste tema passaram a ser divulgadas com base na nova ponderação da pesquisa, conforme a Nota Técnica 02/2025. Consequentemente, a série histórica dos indicadores foi atualizada."
+""
+"Legenda"
+"Símbolo";"Significado"
+"-";"Zero absoluto, não resultante de um cálculo ou arredondamento.
+Ex: Em determinado município não existem pessoas de 14 anos de idade sem instrução."
+"0";"Zero resultante de um cálculo ou arredondamento.
+Ex: A inflação do feijão em determinada Região Metropolitana foi 0.
+Determinado município produziu 400 kg de sementes de girassol e os dados da tabela são expressos em toneladas."
+"X";"Valor inibido para não identificar o informante.
+Ex: Determinado município só possui uma empresa produtora de cimento, logo o valor de sua produção deve ser inibido."
+"..";"Valor não se aplica.
+Ex: Não se pode obter o total da produção agrícola em determinado município quando os produtos agrícolas são contabilizados com unidades de medida distintas."
+"...";"Valor não disponível.
+Ex: A produção de feijão em determinado município não foi pesquisada ou determinado município não existia no ano da pesquisa."
+"A a Z
+(exceto X)";"Significa uma faixa de valores. Varia em função da tabela (se for o caso).
+Ex: O nível de precisão da produção estimada de combustíveis está na faixa A (95 a 100%)"
